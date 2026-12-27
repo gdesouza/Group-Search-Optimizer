@@ -14,4 +14,9 @@ For more information about the theory behind the algorithm, please refer to:
    |- libgso: library files
 
  examples: code for running gso
- 
+
+Go, Rust, and Python ports are available in go/, rust/, and python/.
+See PORTS.md for library usage, all 14 objective functions, validation,
+and a reproducible cross-language benchmark:
+  python3 benchmarks/check.py
+  python3 benchmarks/run.py

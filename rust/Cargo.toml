@@ -1,0 +1,15 @@
+[package]
+name = "group-search-optimizer"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+
+[lib]
+name = "gso"
+path = "src/lib.rs"
+
+[[bin]]
+name = "gso-bench"
+path = "src/main.rs"
+
+[dependencies]
