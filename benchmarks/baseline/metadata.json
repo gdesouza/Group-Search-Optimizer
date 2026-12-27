@@ -1,0 +1,104 @@
+{
+  "timestamp_utc": "2026-12-27T22:20:36.559238+00:00",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpus": 5,
+  "versions": {
+    "go": "go version go1.27.5 linux/amd64",
+    "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]"
+  },
+  "source_sha256": {
+    "benchmarks/run.py": "2890888e9afb1f5e4a33b3eb9fc848dae8a3cffe23ffc14da14a528b54c470e5",
+    "go/cmd/bench/main.go": "7b10efe1f6e72fb477c4bf156f4c61338f4b6d7ba279034c9e3a959d9889485d",
+    "go/go.mod": "48b1395ea55afe464b87f8d0b3679400d790c7f04379ee73b3ba8636cda87446",
+    "go/gso/gso.go": "382055b61147f4f9402ef33015c06bdf595d8c287144eb17af2e135cc4253b1e",
+    "go/gso/gso_test.go": "fdb6d936d435d7139dfa988c38fbdce5cfe1e41852a9b7639b97d95518b97bcc",
+    "go/gso/objectives.go": "502497a87f54bf0320ee0eb6313eefa8643181c22f0d73cc083b039c8435e6da",
+    "python/bench.py": "494beb34ba79cfe95f87a1b2356425eee4e2357708c411d7571e657cc5a7840a",
+    "python/gso.py": "2118855316a6c87005f9240b6188ada3fe493791b66b629c3e77495d82d5cd84",
+    "python/objectives.py": "d9ef4d13050db7fbe2d895811f825c4dd1d8be909ca1c50c312aea11ed6c0417",
+    "python/test_gso.py": "7692d34367ce82eba2bb35ced6979d957e50deb2eb802426d52e31eaa519cadf",
+    "rust/Cargo.lock": "e530ad1ec59af199db1b4a0687c3fdb2bca3f66abd9db1afa681a0f54d7a0277",
+    "rust/Cargo.toml": "6e180fde687bb5554dd5911937a03f40e078495e592491d4f703484296a7e455",
+    "rust/src/lib.rs": "0ae73c2785697b0b3c4a402e4052954a01a872076584879649a6500d562da462",
+    "rust/src/main.rs": "6e28d2a14fb5d8eca3c270ab4c8edabc7b849284a1f117997aece88f9b2a6901"
+  },
+  "parameters": {
+    "functions": [
+      "sphere",
+      "rosenbrock",
+      "rastrigin",
+      "ackley"
+    ],
+    "dimensions": 30,
+    "iterations": 1000,
+    "population": 48,
+    "producers": 1,
+    "seed": 42,
+    "runs": 5,
+    "warmups": 1
+  },
+  "schedule": [
+    [
+      "sphere",
+      "go"
+    ],
+    [
+      "sphere",
+      "python"
+    ],
+    [
+      "sphere",
+      "rust"
+    ],
+    [
+      "rosenbrock",
+      "rust"
+    ],
+    [
+      "rosenbrock",
+      "go"
+    ],
+    [
+      "rosenbrock",
+      "python"
+    ],
+    [
+      "rastrigin",
+      "go"
+    ],
+    [
+      "rastrigin",
+      "rust"
+    ],
+    [
+      "rastrigin",
+      "python"
+    ],
+    [
+      "ackley",
+      "go"
+    ],
+    [
+      "ackley",
+      "rust"
+    ],
+    [
+      "ackley",
+      "python"
+    ]
+  ],
+  "timing": "optimizer wall time; sequential processes; build/startup/JSON excluded",
+  "git_revision": "6fc32647d48a572ef2721b6eb2679ec0dafe1a8a",
+  "git_status": [
+    " M README",
+    "?? .gitignore",
+    "?? PORTS.md",
+    "?? benchmarks/",
+    "?? go/",
+    "?? python/",
+    "?? rust/"
+  ]
+}
